@@ -1,0 +1,6 @@
+﻿КАК ЗАПУСТИТЬ БОТА «АВИАРЕЙСЫ» (ЛАБА № 4, ВАРИАНТ 22)
+
+1. Открой папку Lab4_Variant22 целиком в PyCharm.
+2. Если PyCharm пишет No interpreter, зайди в Settings → Python → Interpreter и выбери Python 3.13.
+3. Сверху выбери «Авиарейсы» и нажми зелёную кнопку Run.
+4. Открой в Telegram @FlightsLab4V22IvanBot и нажми «Старт». Для проверки можно отправить LH400
